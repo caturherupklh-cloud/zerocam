@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZeroCam Privacy Policy</title>
+  <meta name="description" content="Privacy Policy for ZeroCam (id.chpapps.zerocam), including camera stamping, offline maps, GPS track recording, local backups, and optional Google Drive integration.">
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="./index.html">
+        <img class="brand__icon" src="./assets/icon.png" width="512" height="512" alt="ZeroCam icon">
+        <span>ZeroCam</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="./index.html">Home</a>
+        <a href="./privacy.html" aria-current="page">Privacy policy</a>
+        <a href="https://play.google.com/store/apps/details?id=id.chpapps.zerocam" rel="noopener">Google Play</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="doc-head">
+      <div class="wrap wrap--doc">
+        <h1>ZeroCam Privacy Policy</h1>
+        <p class="doc-meta">Effective date: January 1, 2027 (ZeroCam 2.2.0)</p>
+      </div>
+    </div>
+
+    <article class="doc-body">
+      <div class="wrap wrap--doc">
+        <h2>Summary</h2>
+        <p>ZeroCam is a camera that stamps location, time and notes on your photos and videos, with optional offline map and field survey tools. Your photos, videos, maps, survey data and records stay on your device unless you export, share or back them up yourself. ZeroCam has no ads and no analytics, does not require an account, and we do not receive your photos, your location, your maps or any other personal information.</p>
+        <p>To show a street address, a stamp mini-map, a map in PDF reports, or the optional OpenFreeMap road map, ZeroCam sends location or map-area requests to an address service and a map service. You can turn this off. If you choose to connect optional Google Drive auto-save, ZeroCam uploads files directly from your phone to your own Google Drive.</p>
+
+        <h2>Who we are</h2>
+        <p>ZeroCam (<span class="mono">id.chpapps.zerocam</span>) is published by the developer named on its Google Play listing ("we"). You can contact us at the address in "Contact" below.</p>
+
+        <h2>Permissions and why they are used</h2>
+        <p>Camera: to show the preview, take photos (including survey point photos) and record videos.</p>
+        <p>Location, precise and approximate: to print coordinates, address, accuracy and a map on the stamp, to choose the right time zone, and when you use Maps and survey, to show your position on the map, fill in the coordinates of points and photos, measure distances and areas, and record GPS tracks. ZeroCam uses satellites and, when available, the Wi-Fi and mobile-network location provided by your phone. If you take a photo before the location is ready, ZeroCam may keep looking for a short time to complete that photo.</p>
+        <p>Foreground location service (track recording): when you start recording a track in Maps and survey, ZeroCam keeps using your location while the app is in the background or the screen is off. A persistent notification is shown the whole time, and recording stops as soon as you stop it. ZeroCam does not request the Android "Allow all the time" (background) location permission.</p>
+        <p>Microphone: only to record sound in videos. This is optional; without it, videos have no sound.</p>
+        <p>Bluetooth (Nearby devices): only if you connect an external paired Bluetooth GNSS/GPS receiver for map and survey use. ZeroCam lists devices already paired with your phone so you can choose one, and reads positions from it. Track recording uses the phone's GPS.</p>
+        <p>Notifications: only to show that a GPS track is being recorded. Notifications are not used for advertising.</p>
+        <p>Photos, and the location stored in photos: only when you choose existing photos to stamp (import) or attach to a survey point. ZeroCam uses the photo picker so you select which pictures to read, then reads the time, location and camera details stored in those chosen photos. It does not browse the rest of your gallery. On older Android versions this appears as storage access, which is also used to save your photos.</p>
+        <p>Internet and network state: only for addresses (Android Geocoder), the stamp mini-map, the map in PDF reports, map PDFs you create, the optional OpenFreeMap road map, and optional Google Drive uploads when enabled, as described below. ZeroCam also reads the connection type (for example Wi-Fi or 4G) and signal strength on your phone, without contacting any service, so stamp styles that include them can print them.</p>
+        <p>ZeroCam also reads the phone's compass, pressure (barometer) and magnetic sensors to show direction and similar data on the stamp and map. It reads the battery level for stamp styles that show it. Battery level, connection type and signal strength are saved with the photo record on your device.</p>
+
+        <h2>Map and survey</h2>
+        <p>Imported offline maps (GeoPDF, GeoTIFF, MBTiles and calibrated images), points, lines, areas, survey point photos and recorded tracks are stored in app-private storage, work without internet, and do not upload your survey data.</p>
+        <p>Photos taken for a survey point include coordinates, altitude, compass direction and survey stamp details when available, saved into the photo file. When you export KMZ, you can choose to remove coordinates from the photo copies.</p>
+        <p>If you open the optional OpenFreeMap road map, map tiles are downloaded from OpenFreeMap as described below unless "Use less data" is turned on.</p>
+
+        <h2>Backups and exports</h2>
+        <p>Manual backup (.zip) and optional automatic folder backup are off until you choose a file or folder. When used, ZeroCam writes your offline maps and survey data (including attached survey photos and coordinates) together with your camera records (photo and video metadata, coordinates and verification codes), projects, survey layer links, custom stamp styles with logos, and app settings to the file or folder you select (automatic backup uses a <span class="mono">ZeroCam-Map</span> subfolder). Full gallery photos and videos in <span class="mono">Pictures/ZeroCam</span> or <span class="mono">Movies/ZeroCam</span> are not duplicated into backup archives.</p>
+        <p>Automatic folder backup can run after you close the app and merge data from the selected folder.</p>
+        <p>Backup files and exported files (such as PDF, KMZ, KML, GPX, CSV, GeoJSON, SHP, GeoPackage and DXF) are not encrypted and can contain precise locations. Other apps that have access to the folder you chose may read them. If you store a backup or export in a cloud or sync folder, that service's own privacy policy applies. These copies remain after uninstalling ZeroCam and must be deleted separately if needed.</p>
+
+        <h2>Optional Google Drive integration and Google API Limited Use</h2>
+        <div class="doc-callout">
+          <p>ZeroCam's use and transfer to any other app of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+        </div>
+        <p>Connecting Google Drive is completely optional and turned off by default. If you choose to connect your Google account to automatically save ZeroCam photos, videos, reports or backups to Google Drive, ZeroCam requests only the narrow <span class="mono">https://www.googleapis.com/auth/drive.file</span> scope. This scope allows ZeroCam to create and manage only the folders and files that ZeroCam itself creates in your Google Drive; ZeroCam cannot read, modify or delete any other files in your Google Drive.</p>
+        <p>Files uploaded to Google Drive are sent directly from your device to Google's servers over HTTPS using your Google account authorization. ZeroCam has no backend server and never collects, views, stores, shares or sells your Google account credentials, Drive files, photos or metadata. You can disconnect Google Drive at any time inside ZeroCam Settings or revoke access from your Google Account security settings (<a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>).</p>
+
+        <h2>Information that leaves your device</h2>
+        <p>Addresses. ZeroCam sends the coordinates of your location, or of a photo you import or stamp again, to the address service built into your phone (Android Geocoder). On most phones it is run by Google and is covered by Google's Privacy Policy.</p>
+        <p>Map images. ZeroCam downloads map pieces around that location from OpenFreeMap (<a href="https://openfreemap.org" rel="noopener">openfreemap.org</a>) for the stamp mini-map, for the map in PDF reports (the area around the photos in the report), for map PDFs you create (the area you choose), and for the optional OpenFreeMap road map. OpenFreeMap receives the map area requested, your IP address and basic technical details such as the app and Android version. It can work out the approximate area, but does not receive your photos or survey points. Its own privacy policy, at <a href="https://openfreemap.org/privacy" rel="noopener">openfreemap.org/privacy</a>, explains how it handles server logs.</p>
+        <p>These requests use an encrypted connection to OpenFreeMap. They can happen while the camera, the PDF report screen, the map PDF screen or the OpenFreeMap road map is open, not only when you take a photo.</p>
+        <p>To stop both, turn on "Use less data" in Settings. ZeroCam then uses only addresses and maps already stored on your phone. Turning off "Map on the stamp" stops map downloads for ready-made stamp styles. All offline maps and the rest of the app work without internet.</p>
+        <p>Wi-Fi and cell location comes from your phone's own location service, which follows its provider's privacy policy and your phone settings.</p>
+        <p>We do not sell your information or use it for advertising.</p>
+
+        <h2>What ZeroCam stores on your device</h2>
+        <p>Photos are saved in <span class="mono">Pictures/ZeroCam</span>, unstamped originals in <span class="mono">Pictures/ZeroCam/Original</span> if you turn that on, videos in <span class="mono">Movies/ZeroCam</span>, and reports and exports in <span class="mono">Documents/ZeroCam/Laporan</span>. Files in shared storage may be visible to other apps you have allowed to access them, and to any backup service you use.</p>
+        <p>In app-private storage, ZeroCam keeps a record of each photo and video (time, location, address, accuracy, sensor data, notes, a file fingerprint and a verification code), your projects and survey layer links, stamp styles, logos, settings, stored addresses and cached map tiles, as well as your imported offline maps, points, lines, areas, tracks, survey point photo copies and temporary copies of files you export or share. Deleted survey items stay in survey Trash for 30 days unless you remove them sooner.</p>
+
+        <h2>Information inside your files</h2>
+        <p>The stamp is part of the picture, so anyone who sees the photo can read it. Photo files also contain hidden details (metadata): time, phone brand and model, coordinates, address, project, company, officer, survey point and map entries, notes, accuracy and sensor data.</p>
+        <p>Turning off "Location in metadata" in Settings leaves the coordinates out of new photo files. The address, notes and other details are still included, and the stamp still shows what its style contains.</p>
+        <p>Videos can come with separate track files (GPX and SRT) that contain time and coordinates. You can turn these off in Settings.</p>
+
+        <h2>Sharing</h2>
+        <p>ZeroCam shares a photo, video, report, GIS export, backup or stamp style only when you choose to. If you open a location in another map app, its coordinates are passed to that app. Once another app or service receives something, its own privacy practices apply. Check the stamp and the information in a file before you share it.</p>
+
+        <h2>Android and Google Play</h2>
+        <p>ZeroCam excludes its app-private records from Android cloud backup. On Android 12 or later, your data may still be copied when you move directly from one phone to another using Android's transfer tool.</p>
+        <p>Android and Google Play may collect technical information, such as crash and performance data, under Google's Privacy Policy and your device settings. Google Play may show us statistics such as install counts and crash reports. ZeroCam does not add your photos, location, maps or survey data to them.</p>
+
+        <h2>Security</h2>
+        <p>App-private storage is ordinarily restricted by Android to ZeroCam. No storage is completely risk-free: anyone with your unlocked device, your backup folder, or a file you shared may be able to open the data.</p>
+
+        <h2>Keeping and deleting your data</h2>
+        <p>Your data stays on your device until you delete it. You can delete photos, videos and projects in ZeroCam, delete maps and survey items and empty Trash, and clear stored addresses in Settings. Deleting a photo in ZeroCam also removes it from the phone's gallery. On Android 11 and later it stays in Recently deleted for up to 30 days, where you can restore it or delete it permanently at once; on earlier versions its file is deleted right away. For an imported photo, your source photo is kept.</p>
+        <p>To remove all records, settings, survey data and stored maps, clear ZeroCam's storage in Android settings or uninstall the app. Photos, videos and reports in shared storage, manual backups, exported files, files uploaded to your Google Drive and copies you shared are separate; delete them where they are stored. Maps and photos you delete in the app also stay in an automatic backup folder until you delete them there.</p>
+        <p>We hold no data about you, so there is nothing for us to access or delete. For server logs kept by the services above, contact those services.</p>
+
+        <h2>Children's privacy</h2>
+        <p>ZeroCam is a general-audience tool and is not directed at children under 13. We do not knowingly collect personal information from anyone, including children.</p>
+
+        <h2>Changes to this policy</h2>
+        <p>If ZeroCam or its data practices change, we will update this policy and its effective date.</p>
+
+        <h2>Contact</h2>
+        <p><a href="mailto:pcaturheru@gmail.com">pcaturheru@gmail.com</a></p>
+        <p>If you email us, we receive your address and message and use them only to answer you.</p>
+      </div>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__mark">
+        <p class="site-footer__name">ZeroCam</p>
+        <p class="site-footer__meta mono">id.chpapps.zerocam</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="./index.html">Home</a>
+        <a href="https://play.google.com/store/apps/details?id=id.chpapps.zerocam" rel="noopener">Google Play</a>
+        <a href="mailto:pcaturheru@gmail.com">pcaturheru@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

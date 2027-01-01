@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ZeroCam: GPS Camera and Offline Field Survey for Android</title>
+  <meta name="description" content="Stamp photos and videos with GPS coordinates, address, time, and a mini-map. Includes optional offline survey maps, GPS track recording, and PDF reports. 100% free.">
+  <!-- Google Search Console: paste your verification meta tag below when verifying domain ownership -->
+  <!-- <meta name="google-site-verification" content="PASTE_YOUR_CODE_HERE"> -->
+  <link rel="icon" type="image/png" href="./assets/icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap site-header__inner">
+      <a class="brand" href="./index.html">
+        <img class="brand__icon" src="./assets/icon.png" width="512" height="512" alt="ZeroCam icon">
+        <span>ZeroCam</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="#features" data-lang="en">Features</a>
+        <a href="#features" data-lang="id">Fitur</a>
+        <a href="#privacy" data-lang="en">Data</a>
+        <a href="#privacy" data-lang="id">Data</a>
+        <a href="./privacy.html" data-lang="en">Privacy policy</a>
+        <a href="./privacy.html" data-lang="id">Privasi</a>
+        <div class="lang-switch" role="group" aria-label="Language">
+          <button type="button" data-set-lang="en" aria-pressed="true">EN</button>
+          <button type="button" data-set-lang="id" aria-pressed="false">ID</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <h1 data-lang="en">GPS camera and offline field survey.</h1>
+          <h1 data-lang="id">Kamera GPS dan survei peta offline.</h1>
+
+          <p class="hero__lede" data-lang="en">Stamp photos with GPS, address, time, and optional offline survey maps.</p>
+          <p class="hero__lede" data-lang="id">Stempel foto dengan GPS, alamat, waktu, dan peta survei offline opsional.</p>
+
+          <div class="actions">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=id.chpapps.zerocam" rel="noopener">
+              <span data-lang="en">Get on Google Play</span>
+              <span data-lang="id">Unduh di Google Play</span>
+            </a>
+            <a class="btn btn--quiet" href="./privacy.html">
+              <span data-lang="en">Privacy policy</span>
+              <span data-lang="id">Kebijakan privasi</span>
+            </a>
+          </div>
+
+          <p class="hero__note" data-lang="en">Free on Android 8.0+. No ads, no subscriptions.</p>
+          <p class="hero__note" data-lang="id">Gratis untuk Android 8.0+. Tanpa iklan, tanpa langganan.</p>
+        </div>
+
+        <div class="hero__stage">
+          <img class="hero__shot" src="./assets/screen-camera.png" width="1080" height="1920" alt="ZeroCam camera screen stamping coordinates, street address, date, and a mini-map onto a field photo" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--tinted" id="features">
+      <div class="wrap">
+        <h2 class="section-head" data-lang="en">Built for field work</h2>
+        <h2 class="section-head" data-lang="id">Untuk dokumentasi lapangan</h2>
+
+        <ul class="ruled-list">
+          <li class="ruled-list__item">
+            <h3 class="ruled-list__title" data-lang="en">Geotagged stamps</h3>
+            <h3 class="ruled-list__title" data-lang="id">Stempel berkoordinat</h3>
+            <p class="ruled-list__body" data-lang="en">Print DD, DMS, UTM, TM-3, MGRS, or Plus Code coordinates, street address, accuracy, heading, and a mini-map on photos, videos, and panoramas.</p>
+            <p class="ruled-list__body" data-lang="id">Cetak koordinat DD, DMS, UTM, TM-3, MGRS, atau Plus Code, alamat, akurasi, kompas, dan peta kecil di foto, video, dan panorama.</p>
+          </li>
+
+          <li class="ruled-list__item">
+            <h3 class="ruled-list__title" data-lang="en">Offline survey maps</h3>
+            <h3 class="ruled-list__title" data-lang="id">Peta survei offline</h3>
+            <p class="ruled-list__body" data-lang="en">Open GeoPDF, GeoTIFF, MBTiles, calibrated images, or OpenFreeMap. Record GPS tracks, mark photo points, measure areas, and pair Bluetooth GNSS receivers.</p>
+            <p class="ruled-list__body" data-lang="id">Buka GeoPDF, GeoTIFF, MBTiles, gambar terkalibrasi, atau OpenFreeMap. Rekam jejak GPS, tandai titik foto, ukur luas, dan hubungkan GPS Bluetooth.</p>
+          </li>
+
+          <li class="ruled-list__item">
+            <h3 class="ruled-list__title" data-lang="en">PDF reports and GIS export</h3>
+            <h3 class="ruled-list__title" data-lang="id">Laporan PDF dan ekspor GIS</h3>
+            <p class="ruled-list__body" data-lang="en">Link projects to survey layers, generate PDF reports with maps and coordinate tables, and export KMZ, KML, GPX, CSV, GeoJSON, SHP, GPKG, and DXF.</p>
+            <p class="ruled-list__body" data-lang="id">Tautkan proyek ke lapisan survei, buat laporan PDF berisi peta dan tabel koordinat, lalu ekspor KMZ, KML, GPX, CSV, GeoJSON, SHP, GPKG, dan DXF.</p>
+          </li>
+
+          <li class="ruled-list__item">
+            <h3 class="ruled-list__title" data-lang="en">Backup and Google Drive</h3>
+            <h3 class="ruled-list__title" data-lang="id">Cadangan dan Google Drive</h3>
+            <p class="ruled-list__body" data-lang="en">Back up locally via verified .zip or folder sync. Optional Google Drive auto-save uploads directly from your phone using only the drive.file scope.</p>
+            <p class="ruled-list__body" data-lang="id">Cadangkan lokal lewat .zip terverifikasi atau folder otomatis. Google Drive opsional mengunggah langsung dari HP memakai izin terbatas drive.file.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="band">
+      <div class="wrap">
+        <h2 class="section-head" data-lang="en">Inside ZeroCam</h2>
+        <h2 class="section-head" data-lang="id">Tampilan ZeroCam</h2>
+
+        <div class="shots-grid">
+          <figure class="shot-figure">
+            <img src="./assets/screen-track.png" width="1080" height="1920" alt="ZeroCam map view recording a GPS track with points and scale bar" loading="lazy">
+            <figcaption data-lang="en">Offline map with GPS track recording and photo pins.</figcaption>
+            <figcaption data-lang="id">Peta offline dengan rekam jejak GPS dan pin foto.</figcaption>
+          </figure>
+
+          <figure class="shot-figure">
+            <img src="./assets/screen-area.png" width="1080" height="1920" alt="ZeroCam measuring a polygon area on an offline map" loading="lazy">
+            <figcaption data-lang="en">Polygon area measurements linked to project layers.</figcaption>
+            <figcaption data-lang="id">Pengukuran luas poligon yang tertaut ke proyek.</figcaption>
+          </figure>
+
+          <figure class="shot-figure">
+            <img src="./assets/screen-pdf.png" width="1080" height="1920" alt="ZeroCam PDF report preview combining a map, survey tables, and stamped photos" loading="lazy">
+            <figcaption data-lang="en">Combined PDF reports with survey maps and stamped photos.</figcaption>
+            <figcaption data-lang="id">Laporan PDF gabungan berisi peta survei dan foto berstempel.</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band--amber" id="privacy">
+      <div class="wrap">
+        <h2 class="section-head" data-lang="en">Data stays on your device</h2>
+        <h2 class="section-head" data-lang="id">Data tetap di perangkat Anda</h2>
+
+        <table class="facts-table">
+          <tbody>
+            <tr>
+              <th scope="row" data-lang="en">Android package</th>
+              <th scope="row" data-lang="id">Paket Android</th>
+              <td class="mono">id.chpapps.zerocam</td>
+            </tr>
+            <tr>
+              <th scope="row" data-lang="en">Cost</th>
+              <th scope="row" data-lang="id">Biaya</th>
+              <td>
+                <span data-lang="en">100% free. No ads, no analytics, no developer server.</span>
+                <span data-lang="id">100% gratis. Tanpa iklan, tanpa analitik, tanpa server pengembang.</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row" data-lang="en">Optional network use</th>
+              <th scope="row" data-lang="id">Akses internet opsional</th>
+              <td>
+                <span data-lang="en">Android Geocoder, OpenFreeMap tiles, and user-connected Google Drive (drive.file).</span>
+                <span data-lang="id">Android Geocoder, ubin OpenFreeMap, dan Google Drive yang Anda hubungkan (drive.file).</span>
+              </td>
+            </tr>
+            <tr>
+              <th scope="row" data-lang="en">Contact</th>
+              <th scope="row" data-lang="id">Kontak</th>
+              <td><a href="mailto:pcaturheru@gmail.com">pcaturheru@gmail.com</a></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap site-footer__inner">
+      <div class="site-footer__mark">
+        <p class="site-footer__name">ZeroCam</p>
+        <p class="site-footer__meta mono">id.chpapps.zerocam</p>
+      </div>
+      <div class="site-footer__links">
+        <a href="https://play.google.com/store/apps/details?id=id.chpapps.zerocam" rel="noopener">Google Play</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="mailto:pcaturheru@gmail.com">pcaturheru@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      var buttons = document.querySelectorAll('[data-set-lang]');
+      function setLang(lang) {
+        document.documentElement.lang = lang;
+        buttons.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn.getAttribute('data-set-lang') === lang ? 'true' : 'false');
+        });
+      }
+      buttons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          setLang(btn.getAttribute('data-set-lang'));
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

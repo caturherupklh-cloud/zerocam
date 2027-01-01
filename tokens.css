@@ -1,0 +1,58 @@
+/* Hallmark · v2.0.0 · genre: modern-minimal · theme: ZeroCam brand (Furrow-inspired ruled field record) · job: try · nav: edge-aligned · footer: mast · hero: stage */
+/* Hallmark · pre-emit critique: P4 H5 E5 S5 R5 V4 · weakest: P, kept plain utilitarian tone matching ZeroCam 1.0/2.2 store voice rather than marketing copy; led with real app screenshots and exact privacy facts */
+
+:root {
+  --color-paper: oklch(97.2% 0.006 185);
+  --color-paper-2: oklch(99.2% 0.003 185);
+  --color-paper-3: oklch(93.8% 0.011 190);
+  --color-ink: oklch(24.5% 0.036 208);
+  --color-ink-2: oklch(34% 0.03 205);
+  --color-muted: oklch(45% 0.022 204);
+  --color-rule: oklch(88% 0.012 195);
+  --color-brand: oklch(32% 0.058 206);
+  --color-brand-hover: oklch(38% 0.065 206);
+  --color-brand-ink: oklch(98.5% 0.004 185);
+  --color-accent: oklch(87.5% 0.118 82);
+  --color-accent-ink: oklch(24.5% 0.036 208);
+  --color-focus: oklch(40% 0.08 206);
+  --color-good-soft: oklch(93.5% 0.038 158);
+  --color-good-ink: oklch(38% 0.09 155);
+  --color-shadow: oklch(22% 0.03 208 / 0.12);
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --text-xs: 0.8125rem;
+  --text-sm: 0.9375rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-title: clamp(1.25rem, 1.8vw, 1.5rem);
+  --text-section: clamp(2rem, 3.2vw, 2.75rem);
+  --text-hero: clamp(2.5rem, 4.6vw, 3.75rem);
+
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-md: 1rem;
+  --space-lg: 1.5rem;
+  --space-xl: 2.25rem;
+  --space-2xl: 3.5rem;
+  --space-3xl: 5.5rem;
+  --space-section: clamp(4.5rem, 8vw, 7.5rem);
+
+  --gutter: clamp(1.25rem, 3.2vw, 2.5rem);
+  --container-max: 1180px;
+  --doc-max: 780px;
+  --gap-columns: clamp(1.5rem, 3vw, 2.75rem);
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+
+  --shadow-shot: 0 2px 6px var(--color-shadow), 0 18px 36px -18px var(--color-shadow);
+  --dur-micro: 120ms;
+  --dur-short: 180ms;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+}
